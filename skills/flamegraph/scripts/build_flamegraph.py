@@ -424,7 +424,7 @@ def main() -> int:
     dump_json(result, paths["json"])
     print(paths["json"])
     if status == "insufficient_evidence":
-        print("不足以判定: " + str(reason), file=sys.stderr)
+        print("insufficient_evidence / 不足以判定: " + str(reason), file=sys.stderr)
     return 0
 
 

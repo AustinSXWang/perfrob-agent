@@ -102,7 +102,7 @@ class FlamegraphTest(unittest.TestCase):
             result = json.loads((Path(directory) / "flamegraph.json").read_text(encoding="utf-8"))
             self.assertEqual(result["status"], "insufficient_evidence")
             self.assertIn("No perf_sample rows", result["reason"])
-            self.assertIn("不足以判定", completed.stderr)
+            self.assertIn("insufficient_evidence", completed.stderr)
 
     def test_unresolved_samples_are_counted_as_evidence_gap(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
