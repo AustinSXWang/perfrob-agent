@@ -1,0 +1,12 @@
+{
+  "name": "perf-agent",
+  "display_name": "Perf Agent",
+  "version": "1.0.0",
+  "description": "End-to-end Android performance diagnosis using Perfetto traces, ftrace, Android logs, thresholds, and evidence-linked reports.",
+  "instructions": "./AGENT.md",
+  "skills_manifest": "./skills.json",
+  "protocol": "../AGENT_PROTOCOL.md",
+  "invocation": "@perf-agent",
+  "default_output": "standardized_analysis.json",
+  "supports": ["startup", "transition", "scroll_jank", "frame_drop", "thread_blocking", "io", "memory", "android_logs", "batch_analysis"]
+}

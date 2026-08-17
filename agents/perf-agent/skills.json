@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "agent": "perf-agent",
+  "workspace_root": "..",
+  "skills": [
+    {"name": "core", "path": "../skills/core"},
+    {"name": "setup-windows", "path": "../skills/setup-windows"},
+    {"name": "trace-start", "path": "../skills/trace-start"},
+    {"name": "trace-stop", "path": "../skills/trace-stop"},
+    {"name": "log-prep", "path": "../skills/log-prep"},
+    {"name": "launch-analyze", "path": "../skills/launch-analyze"},
+    {"name": "scroll-analyze", "path": "../skills/scroll-analyze"},
+    {"name": "widget-drag", "path": "../skills/widget-drag"},
+    {"name": "report", "path": "../skills/report"},
+    {"name": "batch-analyze", "path": "../skills/batch-analyze"},
+    {"name": "cluster-results", "path": "../skills/cluster-results"},
+    {"name": "export-excel", "path": "../skills/export-excel"},
+    {"name": "cpu-topology", "path": "../skills/cpu-topology"},
+    {"name": "find-process", "path": "../skills/find-process"},
+    {"name": "find-launch", "path": "../skills/find-launch"},
+    {"name": "find-jank", "path": "../skills/find-jank"},
+    {"name": "align-logs", "path": "../skills/align-logs"},
+    {"name": "thread-state", "path": "../skills/thread-state"},
+    {"name": "running", "path": "../skills/running"},
+    {"name": "runnable", "path": "../skills/runnable"},
+    {"name": "system-load", "path": "../skills/system-load"},
+    {"name": "memory", "path": "../skills/memory"},
+    {"name": "sleeping", "path": "../skills/sleeping"},
+    {"name": "io", "path": "../skills/io"},
+    {"name": "blocking", "path": "../skills/blocking"},
+    {"name": "logs", "path": "../skills/logs"}
+  ]
+}

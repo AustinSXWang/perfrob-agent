@@ -1,0 +1,5 @@
+[
+  {"ts": 0, "dur": 400000, "state": "Running", "cpu": 0},
+  {"ts": 400000, "dur": 500000, "state": "Runnable", "cpu": 1},
+  {"ts": 900000, "dur": 100000, "state": "D", "cpu": 1}
+]

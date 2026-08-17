@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze System Load"
+  short_description: "Measure CPU load and rank competing workloads"
+  default_prompt: "Use $system-load to analyze system CPU load around a trace window."

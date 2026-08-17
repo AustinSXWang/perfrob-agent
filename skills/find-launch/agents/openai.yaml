@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Launch Window"
+  short_description: "Locate Android launch and transition time windows"
+  default_prompt: "Use $find-launch to locate the relevant launch or transition window."

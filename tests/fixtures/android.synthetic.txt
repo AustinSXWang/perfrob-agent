@@ -1,0 +1,3 @@
+01-01 00:00:01.000 ActivityManager: Force stopping com.example.app
+01-01 00:00:02.000 ActivityManager: start proc com.example.app
+01-01 00:00:03.000 freezer: freeze com.example.app

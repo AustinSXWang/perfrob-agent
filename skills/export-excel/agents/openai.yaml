@@ -1,0 +1,4 @@
+interface:
+  display_name: "Export Excel"
+  short_description: "Export standardized results to Excel or CSV"
+  default_prompt: "Use $export-excel to export Perf results as a spreadsheet."

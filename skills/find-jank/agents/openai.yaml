@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Frame Jank"
+  short_description: "Locate and group Android frame-drop events"
+  default_prompt: "Use $find-jank to locate and group frame-jank events."

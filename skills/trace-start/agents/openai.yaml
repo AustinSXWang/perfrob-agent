@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start Trace Processor"
+  short_description: "Start and verify a task-scoped Trace Processor"
+  default_prompt: "Use $trace-start to start Trace Processor for an Android trace."

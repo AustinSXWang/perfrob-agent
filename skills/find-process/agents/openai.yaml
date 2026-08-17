@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Foreground Process"
+  short_description: "Identify foreground-process candidates in a trace"
+  default_prompt: "Use $find-process to identify the target foreground process."

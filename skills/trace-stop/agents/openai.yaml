@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stop Trace Processor"
+  short_description: "Safely clean up a task Trace Processor service"
+  default_prompt: "Use $trace-stop to clean up the recorded Trace Processor service."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Android Logs"
+  short_description: "Find kills, freezes, launches, and process evidence"
+  default_prompt: "Use $logs to analyze Android log-side performance evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Report"
+  short_description: "Create evidence-linked JSON, Markdown, and HTML reports"
+  default_prompt: "Use $report to render standardized Perf analysis reports."

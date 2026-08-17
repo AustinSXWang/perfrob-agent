@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "invocation": {
+    "style": "mention",
+    "pattern": "@<registered-agent-id>",
+    "protocol": "./AGENT_PROTOCOL.md",
+    "max_delegation_depth": 3
+  },
+  "agents": [
+    {
+      "id": "perf-agent",
+      "display_name": "Perf Agent",
+      "manifest": "./perf-agent/agent.json",
+      "skills": "./perf-agent/skills.json",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Runnable Wait"
+  short_description: "Diagnose scheduling delays while threads are runnable"
+  default_prompt: "Use $runnable to diagnose long Android Runnable waits."

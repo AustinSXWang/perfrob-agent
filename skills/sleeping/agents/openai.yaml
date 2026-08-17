@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Sleeping Wait"
+  short_description: "Trace long sleeping blocks and wakeup chains"
+  default_prompt: "Use $sleeping to investigate long sleeping blocks and wakeups."

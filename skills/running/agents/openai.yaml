@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Running Time"
+  short_description: "Explain CPU running time and hot-slice anomalies"
+  default_prompt: "Use $running to explain anomalous Android thread running time."

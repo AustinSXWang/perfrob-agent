@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cluster Results"
+  short_description: "Normalize and cluster multi-sample analysis results"
+  default_prompt: "Use $cluster-results to cluster standardized Perf results."

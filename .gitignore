@@ -1,0 +1,53 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local environments and downloaded tools
+.venv/
+.bootstrap/
+.tools/
+windows_environment.json
+
+# Trace, log, dump, and analysis data must never enter the public repository
+runs/
+run_*/
+batch-run/
+/logs/
+artifacts/
+outputs/
+*.pftrace
+*.ftrace
+*.perfetto
+*.perfetto-trace
+*.trace
+*.hprof
+*.heap
+*.dmp
+*.log
+trace_service.json
+trace_processor_info.json
+standardized_analysis.json
+recording-widget-drag-result.json
+comparison_summary.json
+comparison_summary.md
+report.json
+report.md
+report.html
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Offline bundles are Windows-only and must be explicitly reviewed before use
+offline-wheels/
+!platforms/windows/offline-wheels/
+!platforms/windows/offline-wheels/**

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Windows"
+  short_description: "Prepare the supported Windows uv environment"
+  default_prompt: "Use $setup-windows to prepare or diagnose Perf on Windows."

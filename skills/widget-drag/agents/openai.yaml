@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Widget Drag"
+  short_description: "Diagnose screen-recording floating-widget drag jank"
+  default_prompt: "Use $widget-drag to diagnose screen-recording widget drag jank."

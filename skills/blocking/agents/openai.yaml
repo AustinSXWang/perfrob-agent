@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Blocking"
+  short_description: "Attribute non-IO blocking to locks, IPC, or scheduling"
+  default_prompt: "Use $blocking to attribute Android non-IO blocking."

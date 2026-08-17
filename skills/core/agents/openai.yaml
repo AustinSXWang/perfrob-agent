@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perf Core"
+  short_description: "Shared Perf schemas, thresholds, and trace contracts"
+  default_prompt: "Use $core to apply shared Perf contracts to an analysis skill."

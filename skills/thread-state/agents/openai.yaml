@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Thread State"
+  short_description: "Aggregate thread states and flag abnormal dimensions"
+  default_prompt: "Use $thread-state to aggregate Android thread-state evidence."

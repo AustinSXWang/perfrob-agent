@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Android Logs"
+  short_description: "Discover, merge, and deduplicate Android logs"
+  default_prompt: "Use $log-prep to prepare Android logs for analysis."

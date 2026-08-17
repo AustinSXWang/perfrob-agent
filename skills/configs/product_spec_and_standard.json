@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "device": "default",
+  "severity_ratio": {"high": 2.0, "medium": 1.5, "low": 1.2},
+  "state_ratio": {
+    "running": {"low": 0.2, "medium": 0.4, "high": 0.6},
+    "runnable": {"low": 0.1, "medium": 0.2, "high": 0.35},
+    "sleeping": {"low": 0.4, "medium": 0.6, "high": 0.8},
+    "io": {"low": 0.05, "medium": 0.1, "high": 0.2},
+    "non_io": {"low": 0.05, "medium": 0.1, "high": 0.2}
+  },
+  "runnable": {"wait_threshold_ms": 50, "max_queries_per_event": 8},
+  "frame_drop": {"long_frame_ms": 200},
+  "io": {"top_n": 10, "long_io_ms": 100},
+  "log": {"before_minutes": 5, "after_minutes": 5}
+}

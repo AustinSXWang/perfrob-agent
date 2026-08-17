@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Memory"
+  short_description: "Evaluate Android memory counters and pressure signals"
+  default_prompt: "Use $memory to evaluate memory-pressure evidence in a trace."

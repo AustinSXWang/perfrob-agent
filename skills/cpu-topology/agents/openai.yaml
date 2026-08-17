@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resolve CPU Topology"
+  short_description: "Map Android device fingerprints to CPU topology"
+  default_prompt: "Use $cpu-topology to resolve CPU architecture from trace evidence."

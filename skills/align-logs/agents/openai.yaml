@@ -1,0 +1,4 @@
+interface:
+  display_name: "Align Android Logs"
+  short_description: "Align Perfetto trace windows with Android logs"
+  default_prompt: "Use $align-logs to align a trace window with Android log timestamps."

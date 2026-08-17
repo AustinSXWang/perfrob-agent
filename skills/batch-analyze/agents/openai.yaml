@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Trace Batch"
+  short_description: "Analyze trace batches with isolated sample outputs"
+  default_prompt: "Use $batch-analyze to analyze a bounded batch of Android traces."

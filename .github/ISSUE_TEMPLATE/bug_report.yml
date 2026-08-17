@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible agent or skill defect without attaching private performance data
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach real traces, logcat, reports, device identifiers, internal paths, or credentials. Use a synthetic reproduction.
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+      description: Describe the defect using synthetic or redacted structural information only.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [macOS, Linux, Windows, Platform-independent]
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data-safety confirmation
+      options:
+        - label: This issue contains no real trace, log, report, local path, identifier, internal URL, or credential.
+          required: true

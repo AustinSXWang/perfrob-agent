@@ -1,0 +1,5 @@
+{
+  "groups": [
+    {"pid": 42, "thread_name": "RenderThread", "tid": 43, "worst": {"ts": 400000, "dur": 210000}}
+  ]
+}

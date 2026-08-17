@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Launch"
+  short_description: "Orchestrate Android launch and transition diagnosis"
+  default_prompt: "Use $launch-analyze to diagnose an Android launch or transition."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Scroll Jank"
+  short_description: "Orchestrate Android scroll and frame-jank diagnosis"
+  default_prompt: "Use $scroll-analyze to diagnose Android scrolling and rendering jank."

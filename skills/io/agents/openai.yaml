@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze IO"
+  short_description: "Diagnose Android IO waits and filesystem evidence"
+  default_prompt: "Use $io to diagnose Android IO waits and storage evidence."
