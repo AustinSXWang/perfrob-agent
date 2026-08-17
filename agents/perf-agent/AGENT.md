@@ -30,6 +30,8 @@ artifacts in the handoff.
    transitions and frame-drop ranges for scrolling and rendering jank.
 5. Aggregate `thread_state` first, then dispatch only the abnormal dimensions to
    Running, Runnable, Sleeping, IO, Non-IO, system-load, and memory skills.
+   Use flamegraph only when sampled CPU call stacks are present or explicitly
+   requested; sample ratios are not exact CPU duration.
 6. Align trace windows with Android logs when a log-side explanation is needed.
 7. Produce standardized JSON, Markdown/HTML, and optional Excel output. Preserve
    per-sample failures in batch runs and source links for every conclusion.

@@ -14,7 +14,8 @@ BLOCKED_NAMES = {
     "trace_service.json", "trace_processor_info.json", "windows_environment.json",
     "standardized_analysis.json", "recording-widget-drag-result.json",
     "comparison_summary.json", "comparison_summary.md", "report.json",
-    "report.md", "report.html",
+    "report.md", "report.html", "flamegraph.folded", "flamegraph.json",
+    "flamegraph.html", "flamegraph-query.sql",
 }
 BLOCKED_TOP_LEVEL = {"runs", "logs", "artifacts", "outputs", ".tools", ".venv", ".bootstrap"}
 IGNORED_PARTS = {".git", "__pycache__", ".pytest_cache", ".mypy_cache"}

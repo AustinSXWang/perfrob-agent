@@ -22,6 +22,7 @@
     {"name": "align-logs", "path": "../skills/align-logs"},
     {"name": "thread-state", "path": "../skills/thread-state"},
     {"name": "running", "path": "../skills/running"},
+    {"name": "flamegraph", "path": "../skills/flamegraph"},
     {"name": "runnable", "path": "../skills/runnable"},
     {"name": "system-load", "path": "../skills/system-load"},
     {"name": "memory", "path": "../skills/memory"},

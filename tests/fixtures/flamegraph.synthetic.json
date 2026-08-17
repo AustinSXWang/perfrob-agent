@@ -1,0 +1,49 @@
+{
+  "samples": [
+    {
+      "pid": 123,
+      "process_name": "com.example.app",
+      "tid": 123,
+      "thread_name": "main",
+      "cpu_mode": "user",
+      "stack": ["android.os.Looper.loop", "ViewRootImpl.performTraversals"],
+      "sample_count": 60,
+      "first_ts_ns": 1100,
+      "last_ts_ns": 1900
+    },
+    {
+      "pid": 123,
+      "process_name": "com.example.app",
+      "tid": 124,
+      "thread_name": "RenderThread",
+      "cpu_mode": "user",
+      "stack": "[vdso];eglSwapBuffers",
+      "samples": 25,
+      "first_ts_ns": 1200,
+      "last_ts_ns": 1800
+    },
+    {
+      "pid": 123,
+      "process_name": "com.example.app",
+      "tid": 123,
+      "thread_name": "main",
+      "cpu_mode": "user",
+      "stack": ["android.os.Looper.loop", "<unsafe&frame>"],
+      "samples": 15,
+      "unwind_error_count": 1,
+      "first_ts_ns": 1300,
+      "last_ts_ns": 1700
+    },
+    {
+      "pid": 999,
+      "process_name": "com.example.other",
+      "tid": 999,
+      "thread_name": "main",
+      "cpu_mode": "user",
+      "stack": ["other", "work"],
+      "samples": 200,
+      "first_ts_ns": 1100,
+      "last_ts_ns": 1900
+    }
+  ]
+}

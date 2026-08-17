@@ -23,7 +23,7 @@ and credentials are explicitly excluded and checked in CI.
 ```text
 perf-agent/
 ├── .github/                 GitHub issue, pull-request, and CI configuration
-├── agents/perf-agent/       Agent definition and 26-skill manifest
+├── agents/perf-agent/       Agent definition and 27-skill manifest
 ├── skills/                  Shared, platform-independent analysis skills
 ├── platforms/
 │   ├── macos/               venv + pip setup; no uv bootstrap
@@ -79,7 +79,7 @@ counter, or unavailable log anchor must be reported as `insufficient_evidence`.
 
 ## Skills
 
-The 26 registered skills use short, stable names:
+The 27 registered skills use short, stable names:
 
 | | | | |
 | --- | --- | --- | --- |
@@ -87,9 +87,9 @@ The 26 registered skills use short, stable names:
 | `log-prep` | `launch-analyze` | `scroll-analyze` | `widget-drag` |
 | `report` | `batch-analyze` | `cluster-results` | `export-excel` |
 | `cpu-topology` | `find-process` | `find-launch` | `find-jank` |
-| `align-logs` | `thread-state` | `running` | `runnable` |
-| `system-load` | `memory` | `sleeping` | `io` |
-| `blocking` | `logs` | | |
+| `align-logs` | `thread-state` | `running` | `flamegraph` |
+| `runnable` | `system-load` | `memory` | `sleeping` |
+| `io` | `blocking` | `logs` | |
 
 Standard artifact names such as `standardized_analysis.json` remain stable.
 

@@ -26,7 +26,6 @@ exclude=(
   --exclude '*.log'
   --exclude 'runs/'
   --exclude 'run_*/'
-  --exclude 'logs/'
   --exclude '.tools/'
   --exclude '.venv/'
   --exclude '.bootstrap/'

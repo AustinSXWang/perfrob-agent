@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Perfetto Flame Graph"
+  short_description: "Build evidence-linked Perfetto flame graphs"
+  default_prompt: "Use $flamegraph to query sampled Android stacks and build a flame graph with evidence."

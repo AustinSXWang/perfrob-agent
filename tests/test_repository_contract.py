@@ -36,6 +36,10 @@ class RepositoryContractTest(unittest.TestCase):
             ".venv/bin/python",
             ".tools/trace_processor",
             "artifacts/report.html",
+            "run_sample/flamegraph.json",
+            "run_sample/flamegraph.html",
+            "run_sample/flamegraph.folded",
+            "run_sample/flamegraph-query.sql",
         ]
         for candidate in prohibited:
             completed = subprocess.run(

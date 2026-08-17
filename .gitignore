@@ -37,6 +37,10 @@ comparison_summary.md
 report.json
 report.md
 report.html
+flamegraph.folded
+flamegraph.json
+flamegraph.html
+flamegraph-query.sql
 
 # Local credentials and environment overrides
 .env
